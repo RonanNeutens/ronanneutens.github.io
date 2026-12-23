@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- ==========================================================================
+     PROJECT PAGE TEMPLATE
+     To make a new project:
+       1. Copy this file and rename it, e.g. rc-glider.html (lowercase, dashes).
+       2. Replace every piece of placeholder text. Look for "EDIT".
+       3. Put the project's images in assets/img/<project-name>/
+          and CAD/report files in assets/files/<project-name>/
+       4. Add a card for it in assets/js/projects.js
+     Delete any section that doesn't apply to a project.
+     ========================================================================== -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- EDIT: project title and your name -->
+  <title>Project Title | Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <!-- EDIT: your name -->
+      <a class="brand" href="../index.html">Your Name</a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#resume">Resume</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <a class="back-link" href="../index.html#projects">← All projects</a>
+
+    <!-- ================= MEMO HEADER ================= -->
+    <header class="memo-head">
+      <!-- EDIT: title and one-line subtitle -->
+      <h1>Project Title</h1>
+      <p class="memo-subtitle">One line describing what was designed and for whom.</p>
+      <table class="memo-table">
+        <!-- EDIT: delete any row that doesn't apply -->
+        <tr><th>Date</th><td>Month Year – Month Year</td></tr>
+        <tr><th>Context</th><td>Course / club / personal (e.g. APSC 100, UBC)</td></tr>
+        <tr><th>Team</th><td>Team of 4</td></tr>
+        <tr><th>My role</th><td>e.g. CAD lead and testing</td></tr>
+        <tr><th>Status</th><td>Completed / In progress / Prototype</td></tr>
+      </table>
+    </header>
+
+    <div class="project-layout">
+      <article>
+
+        <!-- 1. SUMMARY -->
+        <section id="summary" class="memo-section">
+          <h2><span class="num">01</span>Summary</h2>
+          <div class="summary-box">
+            <!-- EDIT: 2-3 sentences. Problem → what you built → result (with a number if possible). -->
+            <p>
+              State the problem, what you designed, and the key result in two or three
+              sentences. For example: "Designed a ___ to ___. The final prototype
+              achieved ___, meeting ___ of ___ requirements."
+            </p>
+          </div>
+        </section>
+
+        <!-- 2. PROJECT OVERVIEW -->
+        <section id="overview" class="memo-section">
+          <h2><span class="num">02</span>Project overview</h2>
+          <!-- EDIT -->
+          <p>Describe the problem or need, who it was for, and the background a reader needs.</p>
+          <h3>Objectives</h3>
+          <ul>
+            <li>Objective one (what the design must achieve)</li>
+            <li>Objective two</li>
+          </ul>
+          <h3>Constraints &amp; requirements</h3>
+          <ul>
+            <li>Constraint one (e.g. mass under 900 g, budget $50)</li>
+            <li>Constraint two</li>
+          </ul>
+        </section>
+
+        <!-- 3. WHY I CHOSE THIS PROJECT -->
+        <section id="why" class="memo-section">
+          <h2><span class="num">03</span>Why I chose this project</h2>
+          <!-- EDIT -->
+          <p>
+            What drew you to it: the problem, the people it helps, a skill you wanted
+            to build, or a connection to the kind of engineering you want to do.
+          </p>
+        </section>
+
+        <!-- 4. MY ROLE -->
+        <section id="role" class="memo-section">
+          <h2><span class="num">04</span>My role</h2>
+          <!-- EDIT: what YOU did, with action verbs -->
+          <ul>
+            <li>Led / designed / modelled / tested ___</li>
+            <li>Responsible for ___</li>
+            <li>Collaborated with ___ on ___</li>
+          </ul>
+        </section>
+
+        <!-- 5. TOOLS AND SOFTWARE -->
+        <section id="tools" class="memo-section">
+          <h2><span class="num">05</span>Tools and software</h2>
+          <!-- EDIT: one tag per tool, then optional detail -->
+          <ul class="tags" style="margin-bottom:1em">
+            <li class="tag">Fusion 360</li>
+            <li class="tag">Arduino</li>
+            <li class="tag">Excel</li>
+          </ul>
+          <p>Optional: a sentence on how each key tool was used.</p>
+        </section>
+
+        <!-- 6. DESIGN PROCESS & DECISION MAKING -->
+        <section id="decisions" class="memo-section">
+          <h2><span class="num">06</span>Design process &amp; decision making</h2>
+          <!-- EDIT -->
+          <p>Describe the concepts you considered and how you narrowed them down.</p>
+          <h3>Concepts considered</h3>
+          <ul>
+            <li><strong>Concept A:</strong> short description</li>
+            <li><strong>Concept B:</strong> short description</li>
+            <li><strong>Concept C:</strong> short description</li>
+          </ul>
+
+          <h3>Decision matrix</h3>
+          <!-- EDIT: criteria, weights and scores. Add class="chosen" to the winning row. -->
+          <div class="table-wrap">
+            <table class="data-table">
+              <tr><th>Concept</th><th>Criterion 1 (40%)</th><th>Criterion 2 (35%)</th><th>Criterion 3 (25%)</th><th>Weighted total</th></tr>
+              <tr><td>Concept A</td><td>3</td><td>4</td><td>2</td><td>3.10</td></tr>
+              <tr class="chosen"><td>Concept B</td><td>4</td><td>4</td><td>3</td><td>3.75</td></tr>
+              <tr><td>Concept C</td><td>2</td><td>3</td><td>5</td><td>3.10</td></tr>
+            </table>
+          </div>
+          <p class="caption">Scores out of 5. Highlighted row is the selected concept.</p>
+          <p>Explain why the chosen concept won and any trade-offs you accepted.</p>
+        </section>
+
+        <!-- 7. PROTOTYPING & REFINEMENT -->
+        <section id="prototyping" class="memo-section">
+          <h2><span class="num">07</span>Prototyping &amp; refinement</h2>
+          <!-- EDIT: overview of how the design evolved -->
+          <p>
+            Summarize how the design evolved from the first concept to the final
+            version: how many iterations, how each one was built (3D print, cardboard,
+            breadboard, laser cut...) and how each was tested.
+          </p>
+
+          <h3>Iteration summary</h3>
+          <!-- EDIT: one row per version -->
+          <div class="table-wrap">
+            <table class="data-table">
+              <tr><th>Version</th><th>Method</th><th>Main change</th><th>Key finding</th></tr>
+              <tr><td>V1</td><td>Cardboard mock-up</td><td>Initial concept</td><td>Too large to hold comfortably</td></tr>
+              <tr><td>V2</td><td>3D print (PLA)</td><td>Reduced size 30%</td><td>Clip snapped under load</td></tr>
+              <tr class="chosen"><td>V3 (final)</td><td>3D print (PETG)</td><td>Thicker clip, new material</td><td>Met all requirements</td></tr>
+            </table>
+          </div>
+
+          <h3>Iteration log</h3>
+          <!-- EDIT: copy one <div class="iteration"> block per version.
+               Images go in ../assets/img/<project-name>/ -->
+          <div class="timeline">
+
+            <div class="iteration">
+              <div class="iter-head">
+                <span class="iter-badge">V1</span>
+                <div>
+                  <h4>Version 1: first prototype</h4>
+                  <span class="iter-date">Month Year · build method</span>
+                </div>
+              </div>
+              <div class="iter-grid">
+                <dl class="iter-notes">
+                  <dt>Goal</dt><dd>What this version was meant to test or prove.</dd>
+                  <dt>What we built</dt><dd>Short description of the prototype.</dd>
+                  <dt>What we found</dt><dd>Test results, problems discovered, feedback.</dd>
+                  <dt>Decision</dt><dd>What you changed for the next version, and why.</dd>
+                </dl>
+                <figure class="iter-img">
+                  <img src="../assets/img/placeholder.svg" alt="Version 1 prototype">
+                  <figcaption>V1 prototype</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="iteration">
+              <div class="iter-head">
+                <span class="iter-badge">V2</span>
+                <div>
+                  <h4>Version 2: refined design</h4>
+                  <span class="iter-date">Month Year · build method</span>
+                </div>
+              </div>
+              <div class="iter-grid">
+                <dl class="iter-notes">
+                  <dt>Goal</dt><dd>What this version was meant to fix or improve.</dd>
+                  <dt>What changed</dt><dd>The specific changes from V1.</dd>
+                  <dt>What we found</dt><dd>Test results, problems discovered, feedback.</dd>
+                  <dt>Decision</dt><dd>What you changed for the next version, and why.</dd>
+                </dl>
+                <figure class="iter-img">
+                  <img src="../assets/img/placeholder.svg" alt="Version 2 prototype">
+                  <figcaption>V2 prototype</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="iteration final">
+              <div class="iter-head">
+                <span class="iter-badge">V3</span>
+                <div>
+                  <h4>Version 3: final design</h4>
+                  <span class="iter-date">Month Year · build method</span>
+                </div>
+              </div>
+              <div class="iter-grid">
+                <dl class="iter-notes">
+                  <dt>Goal</dt><dd>What this version was meant to fix or improve.</dd>
+                  <dt>What changed</dt><dd>The specific changes from V2.</dd>
+                  <dt>Result</dt><dd>How the final version performed.</dd>
+                </dl>
+                <figure class="iter-img">
+                  <img src="../assets/img/placeholder.svg" alt="Final prototype">
+                  <figcaption>Final prototype</figcaption>
+                </figure>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 8. CAD FILES & IMAGES -->
+        <section id="cad" class="memo-section">
+          <h2><span class="num">08</span>CAD files &amp; images</h2>
+          <!-- EDIT: copy a <figure> block per image. Put images in ../assets/img/<project-name>/ -->
+          <div class="gallery">
+            <figure>
+              <img src="../assets/img/placeholder.svg" alt="Description of image">
+              <figcaption>Fig. 1: Final CAD assembly</figcaption>
+            </figure>
+            <figure>
+              <img src="../assets/img/placeholder.svg" alt="Description of image">
+              <figcaption>Fig. 2: Physical prototype</figcaption>
+            </figure>
+            <figure>
+              <img src="../assets/img/placeholder.svg" alt="Description of image">
+              <figcaption>Fig. 3: Early concept sketch</figcaption>
+            </figure>
+          </div>
+          <h3>Downloads</h3>
+          <!-- EDIT: put files in ../assets/files/<project-name>/ -->
+          <ul class="downloads">
+            <li><span class="ftype">STEP</span><a href="#">Final assembly (.step)</a></li>
+            <li><span class="ftype">PDF</span><a href="#">Engineering drawings (.pdf)</a></li>
+          </ul>
+        </section>
+
+        <!-- 9. TESTING & RESULTS -->
+        <section id="testing" class="memo-section">
+          <h2><span class="num">09</span>Testing &amp; results</h2>
+          <!-- EDIT -->
+          <p>What you tested, how, and what you found.</p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <tr><th>Requirement</th><th>Target</th><th>Measured</th><th>Met?</th></tr>
+              <tr><td>Requirement 1</td><td>value</td><td>value</td><td>✔</td></tr>
+              <tr><td>Requirement 2</td><td>value</td><td>value</td><td>✘</td></tr>
+            </table>
+          </div>
+        </section>
+
+        <!-- 10. PROJECT CONCLUSION -->
+        <section id="conclusion" class="memo-section">
+          <h2><span class="num">10</span>Project conclusion</h2>
+          <!-- EDIT -->
+          <p>
+            The final outcome, how well it met the objectives, and any feedback
+            received (client, instructor, grade).
+          </p>
+
+          <!-- EDIT: VIDEO OF THE FINAL PROJECT. Use ONE of the two options below.
+
+               OPTION A (recommended): YouTube. Upload the video as "Unlisted",
+               click Share > Embed, copy the address inside src="..." and paste it
+               below. Then delete Option B.
+               <div class="video-wrap">
+                 <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                   title="Final project demo" allowfullscreen loading="lazy"></iframe>
+               </div>
+
+               OPTION B: a video file in the repository (keep it under ~50 MB, .mp4).
+               Put it at ../assets/files/<project-name>/demo.mp4 and change the
+               src below. The poster is the picture shown before it plays. -->
+          <figure class="video-figure">
+            <div class="video-wrap">
+              <video controls preload="metadata" poster="../assets/img/placeholder.svg">
+                <source src="../assets/files/project-name/demo.mp4" type="video/mp4">
+                Your browser can't play this video.
+              </video>
+            </div>
+            <figcaption>Video: final prototype in operation</figcaption>
+          </figure>
+        </section>
+
+        <!-- 11. LESSONS LEARNED -->
+        <section id="lessons" class="memo-section">
+          <h2><span class="num">11</span>Lessons learned &amp; next steps</h2>
+          <!-- EDIT -->
+          <ul>
+            <li>What worked well and why</li>
+            <li>What you would do differently</li>
+            <li>How you'd improve the design with more time or budget</li>
+          </ul>
+        </section>
+
+        <!-- 12. FURTHER DATA -->
+        <section id="data" class="memo-section">
+          <h2><span class="num">12</span>Further data</h2>
+          <!-- EDIT: extra tables, full reports, links, references -->
+          <ul class="downloads">
+            <li><span class="ftype">PDF</span><a href="#">Full design report (.pdf)</a></li>
+            <li><span class="ftype">XLSX</span><a href="#">Test data (.xlsx)</a></li>
+            <li><span class="ftype">LINK</span><a href="#">Related link or reference</a></li>
+          </ul>
+        </section>
+
+      </article>
+
+      <!-- ================= SIDEBAR ================= -->
+      <aside class="sidebar">
+        <div class="card">
+          <h4>At a glance</h4>
+          <!-- EDIT: the 3-4 most impressive facts -->
+          <ul class="facts">
+            <li><span class="k">Outcome</span><span class="v">Key result</span></li>
+            <li><span class="k">Duration</span><span class="v">X weeks</span></li>
+            <li><span class="k">Team</span><span class="v">X people</span></li>
+          </ul>
+        </div>
+        <div class="card toc-card">
+          <h4>Contents</h4>
+          <ul class="toc">
+            <li><a href="#summary">Summary</a></li>
+            <li><a href="#overview">Project overview</a></li>
+            <li><a href="#why">Why I chose this project</a></li>
+            <li><a href="#role">My role</a></li>
+            <li><a href="#tools">Tools and software</a></li>
+            <li><a href="#decisions">Design &amp; decisions</a></li>
+            <li><a href="#prototyping">Prototyping &amp; refinement</a></li>
+            <li><a href="#cad">CAD files &amp; images</a></li>
+            <li><a href="#testing">Testing &amp; results</a></li>
+            <li><a href="#conclusion">Conclusion</a></li>
+            <li><a href="#lessons">Lessons learned</a></li>
+            <li><a href="#data">Further data</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <!-- EDIT: your name -->
+      <span>© <span class="year"></span> Your Name</span>
+      <a href="../index.html#projects">← Back to all projects</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
