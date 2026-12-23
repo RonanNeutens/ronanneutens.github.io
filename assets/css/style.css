@@ -111,6 +111,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Resume ---------- */
 .resume-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 2em; }
+.resume-grid-2 { grid-template-columns: repeat(2, 1fr); }
 .card {
   background: var(--bg); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 24px;
